@@ -6,4 +6,4 @@ Une page affiche la liste des machines comprenant leurs identifiants et leurs é
 
 Il est possible de visualiser les rapports des techniciens remplis via l'application mobile, développée dans le cours "Développement Mobile".
 
-Un calendrier est à disposition pour visualiser les maintenances prévues et attribuer prévoir une maintenance pour un technicien.
+Un calendrier est à disposition pour visualiser les maintenances prévues et attribuer une maintenance future pour un technicien.
