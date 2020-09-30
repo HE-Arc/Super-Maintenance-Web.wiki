@@ -4,6 +4,7 @@ Le but de l'application mobile est de rapporter toutes les opérations effectué
 ## Liens utiles
 * [Cahier des charges](./Cahier-des-charges)
 * [Spécifications](./Spécifications)
+* [Maquettes](./Maquettes)
 * [Conception](./Conception)
 * [Planification](./Planification)
 * [Fonctionnalités à améliorer et bugs connus](./Fonctionnalités-à-améliorer-et-bugs-connus)
