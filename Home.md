@@ -21,4 +21,4 @@ TODO Update
 
 
 ## Git Workflow
-Feature branches  TODO add it
+Feature branches
