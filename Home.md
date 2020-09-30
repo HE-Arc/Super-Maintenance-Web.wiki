@@ -15,7 +15,7 @@ Le but de l'application mobile est de rapporter toutes les opérations effectué
 TODO Update
 | Date | Description |
 | ---- | ----|
-| 11.10.2020 | Cahier des charges |
+| dd.mm.yyyy | Cahier des charges |
 
 
 ## Délivrables
