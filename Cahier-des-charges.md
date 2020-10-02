@@ -4,7 +4,7 @@ Le but de l'application est de faciliter la maintenance d'un parc de machines d'
 # Description
 
 ## Page d'accueil
-La page d'accueil affiche la liste des machines avec leurs identifiants, leurs états (active, à l'arrêt) et leurs statistiques de production. Si une machine est en panne, il est également indiqué si un technicien est déjà en charge de la panne ou non.
+La page d'accueil ([maquette](#accueil))affiche la liste des machines avec leurs identifiants, leurs états (active, à l'arrêt) et leurs statistiques de production. Si une machine est en panne, il est également indiqué si un technicien est déjà en charge de la panne ou non.
 Les statistiques de production permettent de détecter des problèmes sur une machine. Ils sont rafraîchis quotidiennement.
 
 ## Rapports de maintenance / panne
@@ -29,7 +29,7 @@ Lorsqu'un technicien ouvre l'application mobile, il doit choisir son identité d
 Une fois "authentifié" sur l'application mobile, la liste des pannes qu'il doit résoudre et des maintenances qu'il doit effectuer s'affiche sur son écran.
 
 ## Attribution des maintenances
-Un calendrier est à disposition pour visualiser les maintenances prévues déjà attribuées et attribuer de nouvelles maintenances aux techniciens.
+Un calendrier ([maquette](#calendrier)) est à disposition pour visualiser les maintenances prévues déjà attribuées et attribuer de nouvelles maintenances aux techniciens.
 Pour ajouter une maintenance, l'utilisateur clique sur un jour pour ouvrir une boîte de dialogue non modale. Il doit ensuite entrer une description du travail à faire et définir le technicien qui est chargé de l'effectuer.
 Une liste déroulante affiche les x maintenances prévues à la date la plus proche du jours actuel, sur la droite de la page. Il est possible de filtrer les événements par machine dans cette liste.
 
@@ -38,4 +38,20 @@ Les machines en panne apparaissent sur la page d'accueil. Il est possible d'attr
 Elles ne peuvent pas être définies dans le calendrier comme une maintenance, car elles doivent être résolues au plus vite et ne sont normalement pas prévues des semaines en avance (on effectuera une maintenance avant la panne si l'on voit l'état de la machine se dégrader).
 
 ## Visualisation les rapports de maintenances et de pannes
-Une page permet de visualiser les rapports de maintenance et de pannes effectués. La liste des maintenances s'affiche sur la gauche de la page et le formulaire, avec le technicien en charge, le temps et la date d'exécution, sur la droite.
+Une page permet de visualiser les rapports de maintenance ([maquette](#rapports-de-maintenance)) et de pannes effectués ([maquette](#rapports-de-maintenance)). La liste des maintenances s'affiche sur la gauche de la page et le formulaire, avec le technicien en charge, le temps et la date d'exécution, sur la droite.
+
+# Objectifs
+
+# Maquettes
+
+## <a name="accueil"></a>Page d'accueil
+![accueil](https://github.com/HE-Arc/Super-Maintenance-Web/blob/master/documentation/images/Accueil.png?raw=true)
+
+## <a name="calendrier"></a>Page de planification des maintenances
+![planification](https://github.com/HE-Arc/Super-Maintenance-Web/blob/master/documentation/images/Planification.png?raw=true)
+
+## <a name="rapport-de-pannes"></a>Page de visualisation des rapports de panne
+![pannes](https://github.com/HE-Arc/Super-Maintenance-Web/blob/master/documentation/images/Pannes.png?raw=true)
+
+## <a name="rapports-de-maintenance"></a>Page de visualisation des rapports de maintenance
+![maintenances](https://github.com/HE-Arc/Super-Maintenance-Web/blob/master/documentation/images/Maintenances.png?raw=true)
