@@ -38,4 +38,4 @@ Les machines en panne apparaissent sur la page d'accueil. Il est possible d'attr
 Elles ne peuvent pas être définies dans le calendrier comme une maintenance, car elles doivent être résolues au plus vite et ne sont normalement pas prévues des semaines en avance (on effectuera une maintenance avant la panne si l'on voit l'état de la machine se dégrader).
 
 ## Visualisation les rapports de maintenances et de pannes
-Une page permet de visualiser les rapports de maintenance et de pannes effectués. La liste des maintenances s'affiche sur la gauche de la page et le formulaire avec le technicien en charge, le temps et la date d'exécution.
+Une page permet de visualiser les rapports de maintenance et de pannes effectués. La liste des maintenances s'affiche sur la gauche de la page et le formulaire, avec le technicien en charge, le temps et la date d'exécution, sur la droite.
