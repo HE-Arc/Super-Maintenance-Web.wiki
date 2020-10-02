@@ -1,9 +1,38 @@
 # But du projet
-Le but de l'application est de faciliter la maintenance des machines d'une entreprise.
+Le but de l'application est de faciliter la maintenance d'un parc de machines d'une entreprise.
 
 # Description
-Une page affiche la liste des machines comprenant leurs identifiants et leurs états. Si la machine est en panne, il est également indiqué si un technicien est déjà en charge de la panne ou non.
 
-Il est possible de visualiser les rapports des techniciens remplis via l'application mobile, développée dans le cours "Développement Mobile".
+## Page d'accueil
+La page d'accueil affiche la liste des machines avec leurs identifiants, leurs états (active, à l'arrêt) et leurs statistiques de production. Si une machine est en panne, il est également indiqué si un technicien est déjà en charge de la panne ou non.
+Les statistiques de production permettent de détecter des problèmes sur un machine. Ils sont rafraîchis quotidiennement.
 
-Un calendrier est à disposition pour visualiser les maintenances prévues et attribuer une maintenance future pour un technicien.
+## Rapports de maintenance / panne
+Il est possible de visualiser les rapports des techniciens. Ces rapports sont remplis via l'application mobile, développée dans le cours "Développement Mobile".
+
+Il y a deux types de rapports différents : 
+* Rapport de maintenance
+* Rapport de panne
+
+Le temps d'exécution d'une maintenance est chronométré sur l'application mobile. Le chronomètre démarre lorsque le formulaire est ouvert et se stoppe lorsque le formulaire est envoyé. 
+
+### Rapport de maintenance
+Il s'agit d'une liste de cases à cocher dans laquelle le technicien indique ce qu'il a effectué durant la maintenance.
+
+### Rapport de panne
+Il s'agit d'un formulaire dans lequel le technicien décrit la panne et indique comment il l'a résolu. Une photo peut-être ajoutée si nécessaire.
+
+## Authentification des techniciens
+Lorsqu'un technicien ouvre l'application mobile, il doit choisir son identité dans une liste déroulante (Nom Prénom).
+
+## Liste de maintenances pour un technicien
+Une fois "authentifié" sur l'application mobile, la liste des pannes qu'il doit résoudre et des maintenances qu'il doit effectuer s'affichent sur son écran.
+
+## Attribution des maintenances
+Un calendrier est à disposition pour visualiser les maintenances prévues déjà attribuées et attribuer des nouvelles maintenances aux techniciens.
+Pour ajouter une maintenance, l'utilisateur clique sur un jour pour ouvrir une boîte de dialogue non modale. Il doit ensuite entrer une description du travail à faire et définir le technicien qui est chargé de l'effectuer.
+
+## Attribution des pannes
+Les machines en panne apparaissent sur la page d'accueil. Il est possible d'attribuer une panne directement depuis la page d'accueil.
+Elles ne peuvent pas être définies dans la calendrier comme une maintenance car elles doivent être résolues au plus vite et ne sont normalement pas prévues des semaines en avance (on effectuera une maintenance avant la panne si l'on voit l'état de la machine se dégrader).
+
