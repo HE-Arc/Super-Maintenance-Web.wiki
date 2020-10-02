@@ -4,7 +4,7 @@ Le but de l'application est de faciliter la maintenance d'un parc de machines d'
 # Description
 
 ## Page d'accueil
-La page d'accueil ([maquette](#accueil))affiche la liste des machines avec leurs identifiants, leurs états (active, à l'arrêt) et leurs statistiques de production. Si une machine est en panne, il est également indiqué si un technicien est déjà en charge de la panne ou non.
+La page d'accueil ([maquette](#accueil)) affiche la liste des machines avec leurs identifiants, leurs états (active, à l'arrêt) et leurs statistiques de production. Si une machine est en panne, il est également indiqué si un technicien est déjà en charge de la panne ou non.
 Les statistiques de production permettent de détecter des problèmes sur une machine. Ils sont rafraîchis quotidiennement.
 
 ## Rapports de maintenance / panne
@@ -31,7 +31,7 @@ Une fois "authentifié" sur l'application mobile, la liste des pannes qu'il doit
 ## Attribution des maintenances
 Un calendrier ([maquette](#calendrier)) est à disposition pour visualiser les maintenances prévues déjà attribuées et attribuer de nouvelles maintenances aux techniciens.
 Pour ajouter une maintenance, l'utilisateur clique sur un jour pour ouvrir une boîte de dialogue non modale. Il doit ensuite entrer une description du travail à faire et définir le technicien qui est chargé de l'effectuer.
-Une liste déroulante affiche les x maintenances prévues à la date la plus proche du jours actuel, sur la droite de la page. Il est possible de filtrer les événements par machine dans cette liste.
+Une liste déroulante affiche les x maintenances prévues à la date la plus proche du jour actuel, sur la droite de la page. Il est possible de filtrer les événements par machine dans cette liste.
 
 ## Attribution des pannes
 Les machines en panne apparaissent sur la page d'accueil. Il est possible d'attribuer une panne directement depuis la page d'accueil.
