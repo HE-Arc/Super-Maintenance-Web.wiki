@@ -4,22 +4,11 @@ Le but de l'application mobile est de rapporter toutes les opérations effectué
 ## Liens utiles
 * [Cahier des charges](./Cahier-des-charges)
 * [Spécifications](./Spécifications)
-* [Maquettes](./Maquettes)
 * [Conception](./Conception)
 * [Planification](./Planification)
 * [Fonctionnalités à améliorer et bugs connus](./Fonctionnalités-à-améliorer-et-bugs-connus)
 * [Avancée hebdomadaire](./Avancée-hebdomadaire)
 
-## Dates importantes
-
-TODO Update
-| Date | Description |
-| ---- | ----|
-| dd.mm.yyyy | Cahier des charges |
-
-
-## Délivrables
-
-
 ## Git Workflow
 Feature branches
+
