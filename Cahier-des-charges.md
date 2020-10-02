@@ -40,8 +40,6 @@ Elles ne peuvent pas être définies dans le calendrier comme une maintenance, c
 ## Visualisation les rapports de maintenances et de pannes
 Une page permet de visualiser les rapports de maintenance ([maquette](#rapports-de-maintenance)) et de pannes effectués ([maquette](#rapports-de-maintenance)). La liste des maintenances s'affiche sur la gauche de la page et le formulaire, avec le technicien en charge, le temps et la date d'exécution, sur la droite.
 
-# Objectifs
-
 # Maquettes
 
 ## <a name="accueil"></a>Page d'accueil
