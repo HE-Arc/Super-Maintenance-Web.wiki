@@ -38,10 +38,10 @@ Elles ne peuvent pas être définies dans le calendrier comme une maintenance, c
 Une page permet de visualiser les rapports de maintenance ([maquette](#rapports-de-maintenance)) et de pannes effectués ([maquette](#rapports-de-maintenance)). La liste des maintenances s'affiche sur la gauche de la page et le formulaire, avec le technicien en charge, le temps et la date d'exécution, sur la droite.
 
 ## Création des utilisateurs
-Les utilisateurs sont entrés en dur dans la base de données. Si le temps le permet en fin de projet, nous ajouterons la possibilité de créer de nouveaux utilisateurs depuis l'application.
+Les utilisateurs sont entrés en dur dans la base de données. Si le temps le permet en fin de projet, nous ajouterons un CRUD pour les utilisateurs.
 
-## Création des tâches de maintenance
-Les tâches de maintenances sont entrées en dur dans la base de données. Si le temps le permet en fin de projet, nous ajouterons la possibilité de créer de nouvelles tâches depuis l'application.
+## Gestion des tâches de maintenance
+Les tâches de maintenances sont entrées en dur dans la base de données. Les utilisateurs sont entrés en dur dans la base de données. Si le temps le permet en fin de projet, nous ajouterons un CRUD pour les tâches.
 
 # Maquettes
 
