@@ -13,4 +13,4 @@
 | GUI | 1 | Visualisation des interventions |
 | GUI | 2 | Visualisation des détails d'une intervention |
 | GUI | 2 | Créer un calendrier avec vuejs / vuetify |
-| GUI | 2 | Visualisation des state de machine |
+| GUI | 2 | Visualisation des states de machine |
