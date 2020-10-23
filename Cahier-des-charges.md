@@ -22,9 +22,6 @@ Il s'agit d'une liste de cases à cocher dans laquelle le technicien indique ce 
 ### Rapport de panne
 Il s'agit d'un formulaire dans lequel le technicien décrit la panne et indique comment il l'a résolu. Une photo peut-être ajoutée si nécessaire.
 
-## Authentification des techniciens
-Lorsqu'un technicien ouvre l'application mobile, il doit choisir son identité dans une liste déroulante (Nom Prénom).
-
 ## Liste de maintenances pour un technicien
 Une fois "authentifié" sur l'application mobile, la liste des pannes qu'il doit résoudre et des maintenances qu'il doit effectuer s'affiche sur son écran.
 
