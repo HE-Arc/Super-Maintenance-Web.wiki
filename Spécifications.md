@@ -13,7 +13,7 @@
 | GUI | 1 | Interface création de tâche panne |
 | GUI | 1 | Visualisation des interventions |
 | GUI | 2 | Visualisation des détails d'une intervention |
-| GUI | 2 | Créer un calendrier avec vuejs / vuetify |
+| GUI | 3 | Créer un calendrier avec vuejs / vuetify |
 | GUI | 3 | Visualisation des statistiques de machine |
 | GUI | 4 | Interface de gestion d'utilisateur |
 | GUI | 4 | Interface de gestion de tâche de dépannage |
