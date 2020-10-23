@@ -8,7 +8,9 @@
 | WebService | 1 | Récupérer la liste des utilisateurs dans la base de données |
 | WebService | 1 | Créer une intervention (dépannage & panne) |
 | WebService | 1 | Récupérer la liste des interventions (dépannage & panne) |
-| GUI | 1 | Créer un calendrier avec vuejs / vuetify |
 | GUI | 1 | Interface création de tâche dépannage |
 | GUI | 1 | Interface création de tâche panne |
+| GUI | 1 | Visualisation des interventions |
+| GUI | 2 | Visualisation des détails d'intervention |
+| GUI | 2 | Créer un calendrier avec vuejs / vuetify |
 | GUI | 2 | Visualisation des state de machine |
