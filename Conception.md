@@ -4,3 +4,9 @@
 
 # Interaction Diagram
 ![Interaction Diagram](https://github.com/HE-Arc/Super-Maintenance-Web/blob/master/documentation/images/Interaction%20diagram.png)
+
+# Schéma entité association
+![https://github.com/HE-Arc/Super-Maintenance-Web/blob/master/documentation/images/SchemaEA.PNG](Schéma entité association)
+
+# Schéma relationnel
+![https://github.com/HE-Arc/Super-Maintenance-Web/blob/master/documentation/images/SchemaRelationel.PNG](Schéma relationnel)
