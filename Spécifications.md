@@ -1,4 +1,3 @@
-/!\ Work in progess /!\
 
 | Tâche | Priorité | Description |
 | ---- | ---- | ---- | 
