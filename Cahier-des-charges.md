@@ -46,13 +46,13 @@ Les tâches de maintenances sont entrées en dur dans la base de données. Les u
 # Maquettes
 
 ## <a name="accueil"></a>Page d'accueil
-![accueil](https://github.com/HE-Arc/Super-Maintenance-Web/blob/master/documentation/images/Accueil.png?raw=true)
+![accueil](./images/Accueil.png?raw=true)
 
 ## <a name="calendrier"></a>Page de planification des maintenances
-![planification](https://github.com/HE-Arc/Super-Maintenance-Web/blob/master/documentation/images/Planification.png?raw=true)
+![planification](./images/Planification.png?raw=true)
 
 ## <a name="rapport-de-pannes"></a>Page de visualisation des rapports de panne
-![pannes](https://github.com/HE-Arc/Super-Maintenance-Web/blob/master/documentation/images/Pannes.png?raw=true)
+![pannes](./images/Pannes.png?raw=true)
 
 ## <a name="rapports-de-maintenance"></a>Page de visualisation des rapports de maintenance
-![maintenances](https://github.com/HE-Arc/Super-Maintenance-Web/blob/master/documentation/images/Maintenances.png?raw=true)
+![maintenances](./images/Maintenances.png?raw=true)
