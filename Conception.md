@@ -9,4 +9,4 @@
 ![https://github.com/HE-Arc/Super-Maintenance-Web/blob/master/documentation/images/SchemaEA.PNG](Schéma entité association)
 
 # Schéma relationnel
-![https://github.com/HE-Arc/Super-Maintenance-Web/blob/master/documentation/images/SchemaRelationel.PNG](Schéma relationnel)
+![https://github.com/HE-Arc/Super-Maintenance-Web/blob/master/documentation/images/SchemaRelationel.PNG?raw=true](Schéma relationnel)
