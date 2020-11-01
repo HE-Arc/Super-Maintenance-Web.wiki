@@ -30,7 +30,7 @@
 ### A discuter aujourd'hui
 - Modification de l'appartenance des Tasks dans la base de données (Maintain -> Machine ?)  
   Si à machine: trouver un moyen de savoir si une tâche est faite ou pas.  
-  Si à maintain: il faudrait rentre en dur à chaque fois les commentaire des tâches.  
+  Si à maintain: il faudrait rentrer en dur à chaque fois les commentaires des tâches.  
   Les deux: solution optimale ?
 
 ### Tâches réalisées
