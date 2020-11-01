@@ -10,3 +10,15 @@
 
 ## Remarques
 - RAS
+
+
+# Vendredi 06.11.2020
+## Tâches réalisées
+- Création base de données
+- Création des seeder
+
+## Tâches pour la semaine prochaine
+- 
+
+## Remarques
+- Perte de temps sur l'assignation des foreign key -> il faut mettre un UnsignedInteger pour les foreign key si non ça ne marche pas.
