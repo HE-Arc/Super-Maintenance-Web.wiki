@@ -1,3 +1,14 @@
+# Vendredi 23.10.2020
+### A discuter aujourd'hui
+- Rien
+
+### Tâches réalisées
+- Planification
+- Spécification
+
+### Tâches pour la semaine prochaine
+- Création base de donnée
+
 # Vendredi 30.10.2020
 ### A discuter aujourd'hui
 - Rien
