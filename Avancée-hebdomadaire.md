@@ -1,1 +1,12 @@
- 
+# Vendredi 30.10.2020
+## Tâches réalisées
+- Début création base de données via Laravel (php artisan)
+- Correction planification.
+- Ajout schéma entité-association & relationnel
+
+## Tâches pour la semaine prochaine
+- Terminer la création de la base de donnée via Laravel
+- Seeder pour la base de donnée
+
+## Remarques
+- RAS
