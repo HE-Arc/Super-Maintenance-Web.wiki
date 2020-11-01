@@ -1,6 +1,6 @@
 # Vendredi 30.10.2020
 ### A discuter aujourd'hui
-- Modification de l'appartenance des Tasks dans la base de données (Maintain -> Machine ?)
+- Rien
 
 ### Tâches réalisées
 - Début création base de données via Laravel (php artisan)
@@ -17,6 +17,7 @@
 
 # Vendredi 06.11.2020
 ### A discuter aujourd'hui
+- Modification de l'appartenance des Tasks dans la base de données (Maintain -> Machine ?)
 
 ### Tâches réalisées
 - Création base de données
