@@ -1,24 +1,24 @@
 # Vendredi 30.10.2020
-## Tâches réalisées
+### Tâches réalisées
 - Début création base de données via Laravel (php artisan)
 - Correction planification.
 - Ajout schéma entité-association & relationnel
 
-## Tâches pour la semaine prochaine
+### Tâches pour la semaine prochaine
 - Terminer la création de la base de donnée via Laravel
 - Seeder pour la base de donnée
 
-## Remarques
+### Remarques
 - RAS
 
 
 # Vendredi 06.11.2020
-## Tâches réalisées
+### Tâches réalisées
 - Création base de données
 - Création des seeder
 
-## Tâches pour la semaine prochaine
+### Tâches pour la semaine prochaine
 - 
 
-## Remarques
+### Remarques
 - Perte de temps sur l'assignation des foreign key -> il faut mettre un UnsignedInteger pour les foreign key si non ça ne marche pas.
