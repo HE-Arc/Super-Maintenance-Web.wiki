@@ -49,7 +49,7 @@ Les tâches de maintenances sont entrées en dur dans la base de données. Les u
 ![accueil](./images/Accueil.png?raw=true)
 
 ## <a name="calendrier"></a>Page de planification des maintenances
-![planification](./images/Planification.png?raw=true)
+![maintenance](./images/Maintenance.png?raw=true)
 
 ## <a name="rapport-de-pannes"></a>Page de visualisation des rapports de panne
 ![pannes](./images/Pannes.png?raw=true)
