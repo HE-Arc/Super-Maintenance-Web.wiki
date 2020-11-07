@@ -9,4 +9,4 @@
 ![Schéma entité association](./images/SchemaEA.png)
 
 # Schéma relationnel
-[Schéma relationnel](./images/SchemaRelationel.PNG)
+![Schéma relationnel](./images/SchemaRelationel.PNG)

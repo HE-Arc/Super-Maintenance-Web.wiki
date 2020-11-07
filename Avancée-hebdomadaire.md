@@ -1,1 +1,44 @@
- 
+# Vendredi 23.10.2020
+### A discuter aujourd'hui
+- Rien
+
+### Tâches réalisées
+- Planification
+- Spécification
+
+### Tâches pour la semaine prochaine
+- Création base de donnée
+
+# Vendredi 30.10.2020
+### A discuter aujourd'hui
+- Rien
+
+### Tâches réalisées
+- Début création base de données via Laravel (php artisan)
+- Correction planification.
+- Ajout schéma entité-association & relationnel
+
+### Tâches pour la semaine prochaine
+- Terminer la création de la base de donnée via Laravel
+- Seeder pour la base de donnée
+
+### Remarques
+- RAS
+
+
+# Vendredi 06.11.2020
+### A discuter aujourd'hui
+- Modification de l'appartenance des Tasks dans la base de données (Maintain -> Machine ?)  
+  Si à machine: trouver un moyen de savoir si une tâche est faite ou pas.  
+  Si à maintain: il faudrait rentrer en dur à chaque fois les commentaires des tâches.  
+  Les deux: solution optimale ?
+
+### Tâches réalisées
+- Création base de données
+- Création des seeder
+
+### Tâches pour la semaine prochaine
+- 
+
+### Remarques
+- Perte de temps sur l'assignation des foreign key -> il faut mettre un UnsignedInteger pour les foreign key si non ça ne marche pas.
