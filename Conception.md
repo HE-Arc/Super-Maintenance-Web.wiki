@@ -6,7 +6,7 @@
 ![Interaction Diagram](./images/Interaction%20diagram.png)
 
 # Schéma entité association
-![Schéma entité association](./images/SchemaEA.PNG)
+![Schéma entité association](./images/SchemaEA.png)
 
 # Schéma relationnel
 [Schéma relationnel](./images/SchemaRelationel.PNG)
