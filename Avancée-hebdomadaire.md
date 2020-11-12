@@ -45,3 +45,20 @@
 
 ### Remarques
 - Perte de temps sur l'assignation des foreign key -> il faut mettre un UnsignedInteger pour les foreign key si non ça ne marche pas.
+
+
+# Vendredi 13.11.2020
+### A discuter aujourd'hui
+- 
+
+### Tâches réalisées
+- Task crud
+- Maintain crud
+- Maintainer crud
+- Statistic crud
+- Machine crud
+- Troubleshooting crud
+
+### Tâches pour la semaine prochaine
+
+### Remarques
