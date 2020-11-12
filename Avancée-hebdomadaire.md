@@ -49,7 +49,7 @@
 
 # Vendredi 13.11.2020
 ### A discuter aujourd'hui
-- 
+- Rien
 
 ### Tâches réalisées
 - Task crud
@@ -60,5 +60,7 @@
 - Troubleshooting crud
 
 ### Tâches pour la semaine prochaine
+-
 
 ### Remarques
+- RAS
