@@ -38,7 +38,10 @@
 - Création des seeder
 
 ### Tâches pour la semaine prochaine
-- 
+- Maintain crud
+- Task crud
+- Interface des maintenances
+- Interface des pannes
 
 ### Remarques
 - Perte de temps sur l'assignation des foreign key -> il faut mettre un UnsignedInteger pour les foreign key si non ça ne marche pas.
