@@ -58,6 +58,7 @@
 - Statistic crud
 - Machine crud
 - Troubleshooting crud
+- Page de résumé de maintenance
 
 ### Tâches pour la semaine prochaine
 -
