@@ -65,3 +65,25 @@
 
 ### Remarques
 - RAS
+
+# Vendredi 20.11.2020
+### A discuter aujourd'hui
+- Rien
+
+### Tâches réalisées
+
+### Tâches pour la semaine prochaine
+
+### Remarques
+- RAS
+
+# Vendredi 27.11.2020
+### A discuter aujourd'hui
+- Rien
+
+### Tâches réalisées
+- Modification de la base de donné et des seeders
+### Tâches pour la semaine prochaine
+
+### Remarques
+- RAS
