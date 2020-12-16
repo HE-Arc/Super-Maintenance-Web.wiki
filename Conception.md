@@ -15,5 +15,4 @@ Dans le diagramme d'interaction, nous retrouvons trois vues principales:
 ![Schéma entité association](./images/Diagramme_entite_association.PNG)
 
 # Schéma relationnel
-
 ![Schéma relationnel](./images/SchemaRelationel.PNG)
