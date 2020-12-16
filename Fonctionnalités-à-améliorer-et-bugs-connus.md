@@ -12,6 +12,10 @@ La création des pannes se fait actuellement sur l'application mobile car, en g�
 ## Application responsive
 Nous avons fait pour que notre application soit responsive mais certaines pages, comme la vue d'une maintenance, voit certains de ses champs texte qui se superposent, il faudrait adapter spécifiquement ceux-ci.
 
+## Fenêtre modale
+A la création et modification d'une maintenance à partir du calendrier, une fenêtre modal s'ouvre. pour la fermer, il faut soit cliquer sur la croix ou presser ESC.
+Comme discuté à la présentation, ce serait plus "User friendly" de pouvoir quitter la fenêtre en cliquant à côté de la fenêtre. 
+
 # Bugs connus
 ## Ordre des machines dans la vue générales
 Lorsqu'une machine est en panne et n'a pas encore de technicien attribué, si on y attribue un technicien, la machine n'apparait plus au même endroit dans la page. Nous n'avons pas corrigé ce bug tout de suite car ce n'est que de l'affichage. Ca ne dégrade pas l'expérience de l'utilisateur.  
