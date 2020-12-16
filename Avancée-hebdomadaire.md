@@ -95,3 +95,21 @@
 
 ### Remarques
 - RAS
+
+# Vendredi 04.12.2020
+### A discuter aujourd'hui
+- Rien
+
+### Tâches réalisées
+- Assigner un technicien à une panne
+- Ajout des maintenances dans le calendrier
+- Ajout et modification des report de pannes
+- Ajustement des report de maintenance
+
+### Tâches pour la semaine prochaine
+- Filtrage par machine
+- Modification et suppression d'une maintenance dans le calendrier
+- Mise à jour automatique sur certains éléments (carte machine, filtre machine, ...)
+
+### Remarques
+- RAS
