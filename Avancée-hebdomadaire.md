@@ -61,7 +61,7 @@
 - Page de résumé de maintenance
 
 ### Tâches pour la semaine prochaine
--
+- Modifier les webs services pour les utiliser depuis l'application mobile
 
 ### Remarques
 - RAS
@@ -71,6 +71,9 @@
 - Rien
 
 ### Tâches réalisées
+- Ajout du calendrier
+- Web services: récupérer les maintains par l'id de la machine
+- Web services: récupérer les pannes par l'id de la machine
 
 ### Tâches pour la semaine prochaine
 
@@ -83,7 +86,12 @@
 
 ### Tâches réalisées
 - Modification de la base de donné et des seeders
+
 ### Tâches pour la semaine prochaine
+- Finir la page de maintenance 
+- Failure page de filtrage par machine dans la page de maintenance et de panne
+- Montrer les maintenances dans le calendrier
+- Assigner une panne a un technicien 
 
 ### Remarques
 - RAS
