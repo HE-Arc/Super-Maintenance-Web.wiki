@@ -3,6 +3,13 @@
 A la base du projet, nous étions parti sur une application web sans gestion d'utilisateur ni de connexion. Nous avons fait ce choix car une application comme la notre est faite pour une utilisation interne à l'entreprise.  
 Après avoir discuté avec Mr. Grunenwald et Mr. Visinand, même si l'application va rester à l'interne de l'entreprise, il serait quand même préférable d'avoir une gestion d'utilisateurs et de connexion.
 
-## Ajout
+## Ajout d'une page de gestion de techniciens
+Nous avons mis une priorité très basse à la gestion des techniciens à partir du site car nous étions parti sur l'idée que l'intégration d'une application comme la notre dans une entreprise allait utiliser des données déjà existantes (ERP par exemple).
+
+## Création d'une panne depuis l'application web
+La création des pannes se fait actuellement sur l'application mobile car, en générale, on constate une panne quand on est devant la machine. A l'utilisation, il serait peut-être pratique d'ajouter cette fonctionnalité sur l'application web. 
+
+## Application responsive
+Nous avons fait pour que notre application soit responsive mais certaines pages, comme la vue d'une maintenance, voit certains de ses champs texte qui se superposent, il faudrait adapter spécifiquement ceux-ci.
 
 # Bugs connus
