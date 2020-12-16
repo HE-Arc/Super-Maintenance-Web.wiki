@@ -1,3 +1,4 @@
+Ci-dessous, les spécifications de notre projet avec la priorité de celles-ci
 
 | Tâche | Priorité | Description |
 | ---- | ---- | ---- | 
