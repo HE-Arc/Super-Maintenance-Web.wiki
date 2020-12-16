@@ -13,3 +13,6 @@ La création des pannes se fait actuellement sur l'application mobile car, en g�
 Nous avons fait pour que notre application soit responsive mais certaines pages, comme la vue d'une maintenance, voit certains de ses champs texte qui se superposent, il faudrait adapter spécifiquement ceux-ci.
 
 # Bugs connus
+## Ordre des machines dans la vue générales
+Lorsqu'une machine est en panne et n'a pas encore de technicien attribué, si on y attribue un technicien, la machine n'apparait plus au même endroit dans la page. Nous n'avons pas corrigé ce bug tout de suite car ce n'est que de l'affichage. Ca ne dégrade pas l'expérience de l'utilisateur.  
+
