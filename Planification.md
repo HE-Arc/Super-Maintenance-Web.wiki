@@ -1,1 +1,2 @@
-[Planification prévisionnelle](./doc/Planning.pdf)
+[Planification prévisionnelle](./doc/Planning previsionnel.pdf)
+[Planification effective](./doc/Planning effectif.pdf)
