@@ -113,3 +113,17 @@
 
 ### Remarques
 - RAS
+
+# Vendredi 11.12.2020
+### A discuter aujourd'hui
+- Rien
+
+### Tâches réalisées
+- Filtrage par machine
+- Modification et suppression d'une maintenance dans le calendrier
+- Mise à jour automatique sur certains éléments (carte machine, filtre machine, ...)
+- Présentation
+### Tâches pour la semaine prochaine
+
+### Remarques
+- RAS
