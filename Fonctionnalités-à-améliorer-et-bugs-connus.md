@@ -9,20 +9,27 @@ Nous avons mis une priorité très basse à la gestion des techniciens à partir
 ## Création d'une panne depuis l'application web
 La création des pannes se fait actuellement sur l'application mobile car, en général, on constate une panne quand on est devant la machine. A l'utilisation, il serait peut-être pratique d'ajouter cette fonctionnalité sur l'application web. 
 
-## Application responsive
-Nous avons fait pour que notre application soit responsive mais certaines pages, comme la vue d'une maintenance, voient certains de leurs champs texte qui se superposent, il faudrait adapter spécifiquement ceux-ci.
-
 ## Fenêtre modale
 A la création et modification d'une maintenance à partir du calendrier, une fenêtre modale s'ouvre. pour la fermer, il faut soit cliquer sur la croix ou presser ESC.
 Comme discuté à la présentation, ce serait plus "User friendly" de pouvoir quitter la fenêtre en cliquant à côté de la fenêtre.
 
-## Chargement des données
-Dans plusieurs pages (Calendrier, maintenance réalisée et panne réalisée) lors du chargement de la page, on voit le message "Aucun élément à afficher" avant que les éléments chargent. Ca serait plus propre d'afficher une icone de chargement. 
-
 ## Verbe Get, Post ... et les autres
-Dans notre code, nous utilisons uniquement des get et des post. Nous avons pensé à la fin du projet qu'il aurait été plus propre d'utiliser également des Delete et Put. Ca nous aurait évité d'utiliser des noms comme "maintain_delete". 
+Dans notre code, nous utilisons uniquement des get et des post. Nous avons pensé à la fin du projet qu'il aurait été plus propre d'utiliser également des Delete et Put. Ça nous aurait évité d'utiliser des noms comme "maintain_delete". 
+Le projet atteint actuellement le niveau 1 de maturité de Richardson.
 
 # Bugs connus
-## Ordre des machines dans la vue générales
-Lorsqu'une machine est en panne et n'a pas encore de technicien attribué, si on y attribue un technicien, la machine n'apparaît plus au même endroit dans la page. Nous n'avons pas corrigé ce bug tout de suite car ce n'est que de l'affichage. Ca ne dégrade pas l'expérience de l'utilisateur.  
+## Chargement des données
+Dans les pages maintenance réalisée et panne réalisée, "Aucun élément à afficher" s'affiche avant l'icône de chargement.
+
+Correction : afficher le loader dans le page de la maintenance ou de la panne. Le loader est actuellement affiché dans la page globale, qui décide si une maintenance ou une panne sera affichée.
+
+## Ordre des machines dans le filtre
+Les machines sont initialement affichées dans l'ordre chronologique. Lorsque l'on sélectionne une autre machine et que l'on revient sur la sélection globale, l'ordre est indéfini. Cela est dû au fonctionnement des clés (attribut key) dans VueJS. Les éléments déjà chargés ne sont pas régénérés et s'affichent où ils étaient précédemment.
+
+Correction : rafraîchir les éléments indépendamment de leur clé.
+
+## Ordre des machines dans la vue générale
+Lorsqu'une machine est en panne et n'a pas encore de technicien attribué et que l'on y attribue un technicien, la machine n'apparaît plus au même endroit dans la page. 
+
+Correction : aucune proposition de correction pour le moment.
 
