@@ -19,6 +19,9 @@ Comme discuté à la présentation, ce serait plus "User friendly" de pouvoir qu
 ## Chargement des données
 Dans plusieurs pages (Calendrier, maintenance réalisée et panne réalisée) lors du chargement de la page, on voit le message "Aucun élément à afficher" avant que les éléments chargent. Ca serait plus propre d'afficher une icone de chargement. 
 
+## Verbe Get, Post ... et les autres
+Dans notre code, nous utilisons uniquement des get et des post. Nous avons pensé à la fin du projet qu'il aurait été plus propre d'utiliser également des Delete et Put. Ca nous aurait évité d'utiliser des noms comme "maintain_delete". 
+
 # Bugs connus
 ## Ordre des machines dans la vue générales
 Lorsqu'une machine est en panne et n'a pas encore de technicien attribué, si on y attribue un technicien, la machine n'apparaît plus au même endroit dans la page. Nous n'avons pas corrigé ce bug tout de suite car ce n'est que de l'affichage. Ca ne dégrade pas l'expérience de l'utilisateur.  
