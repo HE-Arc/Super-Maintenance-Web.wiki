@@ -28,6 +28,9 @@ Les machines sont initialement affichées dans l'ordre chronologique. Lorsque l'
 
 Correction : rafraîchir les éléments indépendamment de leur clé.
 
+## Rafraichissement des maintenances dans le calendrier
+Lorsqu'on modifie une maintenance de le calendrier (nom de la machine et/ou nom du technicien), la fenêtre pop-up a clic de la maintenance ne se met pas à jour. Cela est dû à l'architecture du calendrier. lorsqu'on clic sur la maintenance cela crée la fenêtre et ensuite ça la cache pour la montrer au prochain clic. il faudrait détruire la fenêtre et la recréer à chaque clic. Nous n'avons malheureusement pas eu le temps de finaliser ceci.
+
 ## Ordre des machines dans la vue générale
 Lorsqu'une machine est en panne et n'a pas encore de technicien attribué et que l'on y attribue un technicien, la machine n'apparaît plus au même endroit dans la page. 
 
