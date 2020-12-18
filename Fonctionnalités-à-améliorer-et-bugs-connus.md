@@ -14,7 +14,10 @@ Nous avons fait pour que notre application soit responsive mais certaines pages,
 
 ## Fenêtre modale
 A la création et modification d'une maintenance à partir du calendrier, une fenêtre modale s'ouvre. pour la fermer, il faut soit cliquer sur la croix ou presser ESC.
-Comme discuté à la présentation, ce serait plus "User friendly" de pouvoir quitter la fenêtre en cliquant à côté de la fenêtre. 
+Comme discuté à la présentation, ce serait plus "User friendly" de pouvoir quitter la fenêtre en cliquant à côté de la fenêtre.
+
+## Chargement des données
+Dans plusieurs pages (Calendrier, maintenance réalisée et panne réalisée) lors du chargement de la page, on voit le message "Aucun élément à afficher" avant que les éléments chargent. Ca serait plus propre d'afficher une icone de chargement. 
 
 # Bugs connus
 ## Ordre des machines dans la vue générales
